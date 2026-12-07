@@ -57,7 +57,7 @@
         "source": "git-subdir",
         "url": "https://github.com/saadeghi/daisyui.git",
         "path": "skills/daisyui",
-        "ref": "v5.8.1"
+        "ref": "v5.8.3"
       },
       "strict": false,
       "skills": [
@@ -72,7 +72,7 @@
         "source": "git-subdir",
         "url": "https://github.com/antfu/skills.git",
         "path": "skills",
-        "sha": "4a6bb39e7b45e26402eb215393c51ccf5df1ca4c"
+        "sha": "891e3274dce6202665d6ad8bf5c5e629c102f31f"
       },
       "strict": false,
       "skills": [
